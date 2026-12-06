@@ -11,3 +11,6 @@ data/summary/card_prices/
 
 # Superseded scripts
 archive/
+
+# Scheduled-run logs
+logs/

@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Raw API snapshots are large and re-downloadable going forward
+data/catalog/
+data/prices/
+# Card-level daily history grows quickly; keep set-level summaries in git
+data/summary/card_prices/
+
+# Superseded scripts
+archive/
